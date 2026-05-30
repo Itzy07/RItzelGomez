@@ -1,0 +1,117 @@
+header {
+    background-color: rgb(17, 18, 17);
+    color:aqua;
+    text-align: center;
+    padding: 30px 20px; /*es para crear espacio hacia dentro de la cajita*/
+    border-bottom: 3px solid rgb(237, 84, 84);
+
+}
+
+
+header .logo{
+ width: 20%; /*para que la imagen ocupe todo el ancho de la caja*/
+ max-width:20%; /*para que la imagen no se salga de la caja*/
+ /*max-height:100px; para limitar la altura de la imagen del logo*/
+ margin-bottom: 50px; /*para crear espacio entre la imagen del logo y el texto del encabezado*/
+ display: block;    /* para que no se mueva la imagen de enmedio sin importar el tamaño de la imagen*/
+ margin-left: auto;
+ margin-right:auto;
+ 
+}
+
+header h1{
+    letter-spacing:5px; /*para crear espacio entre las letras*/
+    font-size: 7rem; /*para cambiar el tamaño de la letra*/
+    margin: 0; /*para eliminar el espacio que se crea por defecto en los encabezados*/
+    text-transform: uppercase; /*para convertir el texto a mayusculas*/
+}
+
+header p{
+    color: #888888;
+    font-style: italic; /*para poner el texto en cursiva*/
+    font-size:3rem; /*para cambiar el tamaño de la letra*/
+    margin-top: 5px; /*para crear espacio entre el h1 y el p*/
+}
+
+
+body {
+    background-color: rgb(106, 108, 106) !important;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0; /*para eliminar el espacio que se crea por defecto en el body*/
+    padding:0;
+    line-height: 1.6; /*para mejorar la legibilidad del texto*/
+
+}
+
+main{
+    max-width:2500px; 
+    margin:40px auto; /*arriba-abajo ,  izquiera a derecha*/
+    padding:0 2px; /*arriba-abajo ,  izquiera a derecha*/
+
+}
+
+section{
+    background-color: rgb(17, 18, 17);
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px; /*para redondear las esquinas de la caja*/
+    border-left: 5px solid red;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.7); /*para agregar una sombra a la caja*/
+    overflow: hidden; /*para evitar que el contenido se salga de la caja*/
+    
+
+}
+
+section h2{
+    color: #cc0000;
+    margin-top:0; /*para eliminar el espacio que se crea por defecto en los encabezados*/
+    border-bottom: 1px solid #cc0000; /*para agregar una linea debajo del h2*/
+    padding-bottom: 10px; /*para crear espacio entre el h2 y la linea*/
+    font-size: 2.9rem;       /* Título grande y llamativo */
+}
+
+section p{
+    color:aliceblue;
+    font-size: 2.9rem;       /* Título grande y llamativo */
+}
+
+section img{
+    width: 50%; /*para que la imagen ocupe todo el ancho de la caja*/
+    max-width:100%; /*para que la imagen no se salga de la caja*/
+    height: auto; /*para mantener la proporción de la imagen*/
+    display: block; /*para eliminar el espacio que se crea por defecto en las imágenes*/
+    margin: 20px auto; /*para centrar la imagen y crear espacio arriba y abajo*/
+    border:2px solid #333; /*para agregar un borde a la imagen*/
+    border-radius: 4px; /*para redondear las esquinas de la imagen*/
+}
+
+#carouselExample{
+    margin: 0 auto;
+    max-width:50%; /*para limitar el tamaño del carrusel*/
+}
+
+footer{
+    text-align: center;
+    padding:20px;
+    background-color:#000000;
+    color: #eee7e7;
+    font-size: 2rem; /*para el tamaño de la letra es rem*/
+    border-top: 1px solid #333; /*para agregar una linea arriba del footer*/
+    margin-top: 50px; /*para crear espacio entre el main y el footer*/
+    
+}
+
+
+
+ footer ol{
+    list-style-type: none; /*para eliminar los números de la lista*/
+ }
+footer ul{
+    list-style-type: none; /*para eliminar los puntos de la lista*/
+    color: #cccccc;
+    padding-left: 20px; /*para crear espacio entre el borde del footer y la lista*/
+}
+
+footer ul li{
+    margin-bottom:10px; /*para crear espacio entre los elementos de la lista*/
+}
